@@ -11,7 +11,7 @@ function Carrinho({ pedidos }) {
                 <h2 className={styles.subtitulo}>🛒 Resumo da Compra</h2>
             </div>
             <ul className={styles.listaProdutos}>
-                {pedidos.map((item) => {
+                {pedidos.map((item) => { //para passar as props
                     const subtotal = item.preco * item.quantidade;
 
                     return (
@@ -19,7 +19,7 @@ function Carrinho({ pedidos }) {
                             <img className={styles.fotoProduto} src={item.imagem}></img>
                             <div className={styles.infoProduto}>
                                 <h3>{item.nome}</h3>
-                                <p>{item.quantidade}</p>
+                                <p>Quantidade: {item.quantidade}</p>
                             </div>
 
                             <div className={styles.precoBox}>
